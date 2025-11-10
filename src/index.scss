@@ -1,0 +1,179 @@
+$colour-bg: linear-gradient(45deg, #308fcebd, #2a4d70dc);
+$colour-text: linear-gradient(45deg, #1431d8ac, #153166f5);
+$white: #f0f2f5;
+$colour-dark: #001549;
+$colour-shadow: #0d38a494;
+
+* {
+  font-family: "Nunito Sans", sans-serif !important;
+  font-optical-sizing: auto !important;
+}
+
+body {
+  background: $colour-bg;
+  color: $colour-dark;
+  overflow-x: hidden;
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.container {
+  display: flex;
+  background: $white;
+}
+
+.btn-auth {
+  background: $colour-bg;
+
+  &:hover {
+    border-color: $colour-dark;
+  }
+}
+
+.title {
+  text-align: center;
+  padding-bottom: 1.7vh;
+  font-weight: 600;
+  background: $colour-text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.formWrapper {
+  padding: 2rem;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.linkRight {
+  text-align: right;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.input {
+  & .MuiInputBase-input {
+    color: $colour-dark;
+  }
+}
+
+.btn-pass,
+.btn-back {
+  color: $colour-dark !important;
+  text-decoration: none !important;
+
+  &:hover {
+    text-shadow: 0 0 8px $colour-shadow;
+  }
+}
+
+.logo {
+  width: 150px;
+}
+
+.hideShowIcon:focus {
+  outline: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a:hover {
+    color: #747bff;
+  }
+
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+@media (min-width:1200px) {
+
+  .input {
+    & .MuiInputBase-input {
+      font-size: 1.35rem;
+    }
+
+    & .MuiInputLabel-root {
+      font-size: 1.15rem;
+    }
+
+    & .MuiFormHelperText-root {
+      font-size: 1.15rem;
+    }
+  }
+
+  :root .btn-auth {
+    margin-top: 10px;
+    font-size: 1.1rem;
+  }
+
+  .logo {
+    padding-top: 0.9vh;
+    width: 150px;
+    padding-bottom: 0.9vh;
+  }
+
+  .title {
+    padding-bottom: 2.7vh;
+  }
+
+}

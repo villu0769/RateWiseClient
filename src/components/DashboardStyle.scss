@@ -1,0 +1,128 @@
+$main_gradient: linear-gradient(45deg, #308fcebd, #2a4d70dc);
+$text_color: #002072;
+$drawerWidth : 14.4vw;
+$drawerWidth_mobile :56vw;
+$border_color: #0020722d;
+$drawerContentWidth: 14vw;
+$drawerContentWidth_mobile: 55.3vw;
+
+.navigationContent {
+  height: 100vh;
+  padding-left: 2%;
+
+  .MuiButtonGroup-grouped {
+    padding-top: 2vh;
+    display: block;
+    width: 99%;
+    color: $text_color;
+    padding-bottom: 2vh;
+    border-color: $border_color;
+  }
+}
+
+.navigation {
+  width: $drawerWidth;
+  background: transparent;
+  height: 50vh;
+
+}
+
+.MuiDrawer-paper {
+  width: $drawerWidth !important;
+  margin-top: 64px;
+}
+
+.footer {
+  font-size: 85%;
+  padding: 0;
+  color: $text_color;
+  margin-top: 4vh;
+  background-color: white;
+  padding-top: 3vh;
+  transition: margin 195ms ease;
+  padding-bottom: 4vh;
+}
+
+#headerLogo {
+  position: absolute;
+  height: 50px;
+  width: 159px;
+  margin-left: calc(50vw - 24px - 80px);
+}
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  padding-bottom: 0px;
+  justify-content: flex-end;
+  min-height: 60px;
+}
+
+.drawer-header h2 {
+  width: calc(100% - 80px);
+  text-align: center;
+  font-size: 110%;
+  color: $text_color;
+}
+
+.footerOpen {
+  padding-left: $drawerWidth;
+  transition: padding 195ms ease;
+  box-sizing: border-box;
+}
+
+.main {
+  text-align: center;
+  flex-grow: 1;
+  padding: 24px;
+  transition: margin 195ms cubic-bezier(0.4, 0, 0.6, 1);
+  min-height: calc(100vh - 70px - 3vh);
+  margin-top: 20px;
+  margin-left: 0;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+.mainOpen {
+  margin-left: $drawerWidth;
+  width: calc(100vw - #{$drawerWidth});
+  transition: margin 195ms cubic-bezier(0.0, 0, 0.2, 1), width 195ms cubic-bezier(0.0, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+@media only screen and (max-width: 900px) {
+  $drawerWidth: 40vw;
+  $drawerContentWidth: 38vw;
+
+  .drawer-header {
+    min-height: 64px;
+  }
+
+  .navigationContent {
+    width: $drawerContentWidth_mobile;
+  }
+
+  .MuiDrawer-paper {
+    width: $drawerWidth_mobile !important;
+    margin-top: 56px;
+  }
+
+  .navigation {
+    width: $drawerWidth_mobile;
+  }
+
+  .main {
+    padding-top: 0;
+  }
+
+  .mainOpen {
+    margin-left: 0;
+    width: 100vw;
+  }
+
+  .footerOpen {
+    margin-left: 0;
+    width: 100vw;
+  }
+}

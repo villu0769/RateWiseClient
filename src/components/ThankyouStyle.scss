@@ -1,0 +1,31 @@
+$colour-bg: linear-gradient(45deg, #308fcebd, #2a4d70dc);
+$colour-text: linear-gradient(45deg, #1431d8ac, #153166f5);
+$colour-first: #002072;
+
+.box-thank {
+  width: 60vw;
+  margin-left: calc((100vw - 60vw) / 2);
+}
+
+.title-thank,
+.title-desc {
+  background: $colour-text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media only screen and (max-width: 700px) {
+  .box-thank {
+    width: 96vw;
+    height: 50%;
+    margin-left: 2vw;
+  }
+}
+
+@media only screen and (min-width: 700px) and (max-width: 1100px) {
+  .box-thank {
+    width: 80vw;
+    height: 50%;
+    margin-left: 10vw;
+  }
+}

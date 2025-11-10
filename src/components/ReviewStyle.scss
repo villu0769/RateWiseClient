@@ -1,0 +1,40 @@
+$colour-bg: linear-gradient(45deg, #308fcebd, #2a4d70dc);
+$colour-text: linear-gradient(45deg, #1431d8ac, #153166f5);
+
+.star {
+  .MuiRating-icon {
+    font-size: 3.2rem;
+  }
+}
+
+.title-review {
+  background: $colour-text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media only screen and (min-width: 720px) and (max-width: 800px) {
+
+  .star {
+    .MuiRating-icon {
+      font-size: 6.1rem;
+    }
+  }
+}
+
+@media only screen and (min-width: 801px) and (max-width: 1200px) {
+
+  .star {
+    .MuiRating-icon {
+      font-size: 6.9rem;
+    }
+  }
+}
+
+@media only screen and (min-width: 1201px) {
+  .star {
+    .MuiRating-icon {
+      font-size: 8.2rem;
+    }
+  }
+}

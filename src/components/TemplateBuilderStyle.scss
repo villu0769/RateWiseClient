@@ -1,0 +1,46 @@
+$colour-dark: #001751;
+
+.questionBox {
+    color: $colour-dark;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    flex-grow: 1;
+    box-shadow: 0 2px 6px rgba(0, 10, 15, 0.4);
+    margin-bottom: 1.5%;
+    padding-left: 7px;
+    transition:
+        max-height 0.4s linear,
+        background-color 0.3s ease;
+    background-color: white;
+    overflow-y: hidden;
+
+    &.expanded {
+        max-height: 700px;
+        background-color: rgb(255, 205, 0);
+    }
+}
+
+.innerQuestionBox {
+    background-color: white;
+    border-bottom-right-radius: 7px;
+    color: $colour-dark;
+    border-top-right-radius: 7px;
+}
+
+.typeIcon {
+    margin-right: 7px;
+    vertical-align: bottom;
+}
+
+.radioButton {
+    vertical-align: middle;
+    margin-bottom: 4px;
+    margin-right: 5px;
+}
+
+.saving-status {
+    margin-bottom: 1%;
+    text-align: right;
+    font-size: smaller;
+    color: $colour-dark;
+}
